@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: business.weather.v1
+api:
+  openweathermap:
+    apikey: b9f33942864bb71bd8e4c01486c604fe
+    url: "https://api.openweathermap.org/data/2.5/weather?q={city}&APPID=${api.openweathermap.apikey}"
